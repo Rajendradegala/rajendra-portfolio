@@ -58,28 +58,29 @@ async function loadProjects() {
 
     // Fallback projects: displayed whenever the backend is unavailable
     const fallbackProjects = [
-        {
-            title: 'Explore India - AEM Tourism Website',
-            description: 'A tourism website developed as an Adobe Experience Manager learning project. It includes reusable components, page templates, content authoring, and custom component development to showcase Indian travel destinations.',
-            technologies: 'Adobe Experience Manager 6.5, Java, HTL, Sling Models, OSGi, JCR, Maven',
-            projectUrl: '',
-            imageUrl: ''
-        },
-        {
-            title: 'Distributed Task Scheduling Engine',
-            description: 'Designed a distributed scheduler capable of executing scheduled jobs with retry mechanisms and fault-tolerant execution. Improved task execution throughput by approximately 40% using asynchronous processing and concurrent worker threads. Implemented distributed locking and job prioritization to prevent duplicate execution across multiple application instances. Built monitoring dashboards for job execution status, failures, and execution latency.',
-            technologies: 'Java, Spring Boot, Redis, MySQL',
-            projectUrl: '',
-            imageUrl: ''
-        },
-        {
-            title: 'API Rate Limiter & Authentication Gateway',
-            description: 'Developed a centralized API gateway supporting JWT authentication, request validation, and role-based authorization. Implemented token bucket rate-limiting algorithms using Redis to efficiently manage high request volumes. Reduced unauthorized requests by enforcing secure authentication and centralized access policies. Designed reusable middleware components to simplify API security across multiple backend services.',
-            technologies: 'Java, Spring Boot, Redis',
-            projectUrl: '',
-            imageUrl: ''
-        }
-    ];
+    {
+        title: 'Explore India - AEM Tourism Website',
+        description: 'A tourism website developed as an Adobe Experience Manager learning project. It includes reusable components, page templates, content authoring, and custom component development to showcase Indian travel destinations.',
+        technologies: 'Adobe Experience Manager 6.5, Java, HTL, Sling Models, OSGi, JCR, Maven',
+        projectUrl: '',
+        imageUrl: 'images/explore-india.jpeg'
+    },
+    {
+        title: 'Distributed Task Scheduling Engine',
+        description: 'Designed a distributed scheduler capable of executing scheduled jobs with retry mechanisms and fault-tolerant execution. Improved task execution throughput by approximately 40% using asynchronous processing and concurrent worker threads. Implemented distributed locking and job prioritization to prevent duplicate execution across multiple application instances. Built monitoring dashboards for job execution status, failures, and execution latency.',
+        technologies: 'Java, Spring Boot, Redis, MySQL',
+        projectUrl: '',
+        imageUrl: 'images/task-scheduler.png'
+    },
+    {
+        title: 'API Rate Limiter & Authentication Gateway',
+        description: 'Developed a centralized API gateway supporting JWT authentication, request validation, and role-based authorization. Implemented token bucket rate-limiting algorithms using Redis to efficiently manage high request volumes. Reduced unauthorized requests by enforcing secure authentication and centralized access policies. Designed reusable middleware components to simplify API security across multiple backend services.',
+        technologies: 'Java, Spring Boot, Redis',
+        projectUrl: '',
+        imageUrl: 'images/api-gateway.png'
+    }
+];
+
 
     let projects = fallbackProjects;
 
